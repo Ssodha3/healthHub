@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/map_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.google.android.gms.maps.MapFragment"
+        android:layout_width="@dimen/zero"
+        android:layout_height="@dimen/zero"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/activityTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/activity_title_background"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/padding_horizontal_medium"
+        android:paddingVertical="@dimen/padding_vertical_small"
+        android:text="@string/activity_title"
+        android:textColor="@color/color_text_primary"
+        android:textSize="@dimen/activity_title_text_size"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/statsPager"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/stats_pager_height"
+        android:layout_marginBottom="@dimen/margin_bottom_medium"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Dot indicators to show pager position -->
+    <LinearLayout
+        android:id="@+id/pagerIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_bottom_small"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/statsPager"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/activityTitle">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="@dimen/dot_size"
+            android:layout_height="@dimen/dot_size"
+            android:layout_margin="@dimen/dot_margin"
+            android:background="@drawable/dot_selected" />
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="@dimen/dot_size"
+            android:layout_height="@dimen/dot_size"
+            android:layout_margin="@dimen/dot_margin"
+            android:background="@drawable/dot_unselected" />
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="@dimen/dot_size"
+            android:layout_height="@dimen/dot_size"
+            android:layout_margin="@dimen/dot_margin"
+            android:background="@drawable/dot_unselected" />
+
+        <View
+            android:id="@+id/dot4"
+            android:layout_width="@dimen/dot_size"
+            android:layout_height="@dimen/dot_size"
+            android:layout_margin="@dimen/dot_margin"
+            android:background="@drawable/dot_unselected" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/startButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/round_button_background_green"
+        android:padding="@dimen/padding_medium"
+        android:src="@drawable/baseline_play_arrow_24"
+        android:contentDescription="@string/start_button_description"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintVertical_bias="0.42" />
+
+    <ImageButton
+        android:id="@+id/stopButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/round_button_background_red"
+        android:padding="@dimen/padding_medium"
+        android:src="@drawable/baseline_stop_24"
+        android:contentDescription="@string/stop_button_description"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="@dimen/back_button_size"
+        android:layout_height="@dimen/back_button_size"
+        android:background="@drawable/round_button_background"
+        android:contentDescription="@string/back_button_description"
+        android:src="@drawable/baseline_close_24"
+        app:layout_constraintBottom_toBottomOf="@+id/pagerIndicator"
+        app:layout_constraintEnd_toStartOf="@+id/pagerIndicator"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/pagerIndicator" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

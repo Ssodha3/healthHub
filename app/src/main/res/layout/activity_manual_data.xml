@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background_dark"
+    tools:context=".activities.ManualDataActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/exerciseTypeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:text="@string/manual_exercise_label"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/exercise_title_text_size"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/setsLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:text="@string/manual_sets_label"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="@dimen/label_text_size"
+            app:layout_constraintEnd_toStartOf="@+id/repsLabel"
+            app:layout_constraintHorizontal_chainStyle="spread"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/exerciseTypeText" />
+
+        <TextView
+            android:id="@+id/repsLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/manual_reps_label"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="@dimen/label_text_size"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/setsLabel"
+            app:layout_constraintTop_toTopOf="@+id/setsLabel" />
+
+        <NumberPicker
+            android:id="@+id/setsPicker"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/number_picker_height"
+            android:theme="@style/NumberPickerStyle"
+            app:layout_constraintEnd_toEndOf="@+id/setsLabel"
+            app:layout_constraintStart_toStartOf="@+id/setsLabel"
+            app:layout_constraintTop_toBottomOf="@+id/setsLabel" />
+
+        <NumberPicker
+            android:id="@+id/repsPicker"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/number_picker_height"
+            android:theme="@style/NumberPickerStyle"
+            app:layout_constraintEnd_toEndOf="@+id/repsLabel"
+            app:layout_constraintStart_toStartOf="@+id/repsLabel"
+            app:layout_constraintTop_toBottomOf="@+id/repsLabel" />
+
+        <TextView
+            android:id="@+id/totalRepsText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_small"
+            android:text="@string/manual_total_reps"
+            android:textColor="@color/color_count_text"
+            android:textSize="@dimen/total_reps_text_size"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/setsPicker" />
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_medium"
+            android:backgroundTint="@color/color_count_text"
+            android:text="@string/manual_save_button"
+            android:textColor="@color/color_text_primary"
+            app:layout_constraintEnd_toStartOf="@+id/cancelButton"
+            app:layout_constraintHorizontal_chainStyle="packed"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/totalRepsText" />
+
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/margin_small"
+            android:backgroundTint="@color/color_finish_button"
+            android:text="@string/manual_cancel_button"
+            android:textColor="@color/color_text_primary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/saveButton"
+            app:layout_constraintTop_toTopOf="@+id/saveButton" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/stat_card_margin_horizontal"
+        app:cardBackgroundColor="@color/stat_card_background"
+        app:cardCornerRadius="@dimen/stat_card_corner_radius"
+        app:cardElevation="@dimen/zero">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="@dimen/stat_card_padding">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/stat_vitals_label"
+                android:textColor="@color/color_text_secondary"
+                android:textSize="@dimen/stat_label_text_size" />
+
+            <TextView
+                android:id="@+id/heartRateText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/stat_value_margin_top"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/stat_heart_rate_label"
+                android:textColor="@color/color_text_primary" />
+
+            <TextView
+                android:id="@+id/caloriesText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/stat_value_margin_top"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/stat_calories_label"
+                android:textColor="@color/color_text_primary" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

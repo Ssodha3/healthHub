@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">HEALTH HUB</string>
+    <string name="measuring_heart_rate">Heart Rate: Measuring...</string>
+    <string name="server_client_id">724900084530-kvj754mifl2qmq68iuof7vv07sl3rl2i.apps.googleusercontent.com</string>
+
+    <string name="workout_icon_description">Workout type icon</string>
+
+    <string name="body_tracker_title">SQUAT COUNTER</string>
+    <string name="body_tracker_status_ready">READY</string>
+    <string name="body_tracker_timer_default">00:00:00</string>
+    <string name="body_tracker_heart_rate_default">-- bpm</string>
+    <string name="body_tracker_calories_default">0.0 cal</string>
+    <string name="body_tracker_finish">FINISH</string>
+    <string name="initial_sqants">0</string>
+    <string name="seprator">|</string>
+    <string name="activity_title">Activity</string>
+    <string name="start_button_description">Start</string>
+    <string name="stop_button_description">Stop</string>
+    <string name="back_button_description">Back</string>
+    <string name="main_title">HEALTH</string>
+    <string name="main_subtitle">HUB</string>
+    <string name="notification_button_description">Notifications</string>
+    <string name="manual_exercise_label">Exercise</string>
+    <string name="manual_sets_label">SETS</string>
+    <string name="manual_reps_label">REPS</string>
+    <string name="manual_total_reps">Total: 30 reps</string>
+    <string name="manual_save_button">SAVE</string>
+    <string name="manual_cancel_button">CANCEL</string>
+    <string name="stat_distance_label">DISTANCE</string>
+    <string name="stat_distance_default">0.00 km</string>
+    <string name="stat_speed_label">SPEED</string>
+    <string name="stat_speed_default">0.00 km/h</string>
+    <string name="stat_time_label">TIME</string>
+    <string name="stat_vitals_label">VITALS</string>
+    <string name="stat_heart_rate_label">Heart Rate</string>
+    <string name="stat_calories_label">Calories</string>
+    <string name="snooze_interval">Snooze Interval</string>
+    <string name="_10_minutes">10 minutes</string>
+    <string name="set_how_long_to_snooze_workout_reminders_up_to_3_times_per_day">Set how long to snooze workout reminders (up to 3 times per day).</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+
+    <string name="meal_450_kcal">450 kcal</string>
+    <string name="paneer_meal">Paneer Stir-Fry with Quinoa &amp; Veggies</string>
+</resources>

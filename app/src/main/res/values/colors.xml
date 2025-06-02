@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_background_dark">#000000</color>
+    <color name="color_text_primary">#FFFFFF</color>
+    <color name="color_count_text">#4CAF50</color>
+    <color name="color_status_text">#FF9800</color>
+    <color name="color_finish_button">#F44336</color>
+    <color name="activity_title_background">#80000000</color>
+    <color name="color_text_secondary">#AAAAAA</color>
+    <color name="workout_card_background">#33FFFFFF</color>
+    <color name="stat_card_background">#B3000000</color>
+</resources>

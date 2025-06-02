@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:paddingHorizontal="@dimen/padding_horizontal_large"
+    android:paddingVertical="@dimen/padding_medium">
+
+    <!-- Top row with activity type and time -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/margin_bottom_row">
+
+        <!-- Activity type with accent color -->
+        <TextView
+            android:id="@+id/activityType"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="@dimen/text_size_activity"
+            android:textStyle="bold"
+            android:textColor="@color/accent_color"
+            android:text="@string/activity_type" />
+
+        <!-- Time in subtle color -->
+        <TextView
+            android:id="@+id/timeRange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/text_size_time_range"
+            android:textColor="@color/sub_text"
+            android:text="@string/time_range" />
+    </LinearLayout>
+
+    <!-- Stats with proper formatting -->
+    <TextView
+        android:id="@+id/stats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/text_size_stats"
+        android:textColor="@color/primary_text"
+        android:lineSpacingExtra="4sp"
+        android:text="@string/workout_stats" />
+
+    <!-- Subtle bottom divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/divider_height"
+        android:layout_marginTop="@dimen/margin_top_small"
+        android:background="@color/divider_color" />
+</LinearLayout>

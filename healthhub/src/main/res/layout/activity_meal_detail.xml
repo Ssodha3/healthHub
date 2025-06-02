@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/padding_large">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/addButton">
+
+        <TextView
+            android:id="@+id/mealDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/meal_detail_text_size"
+            android:textColor="@color/text_primary"
+            android:lineSpacingExtra="@dimen/line_spacing"
+            android:paddingBottom="@dimen/detail_padding_bottom" />
+    </ScrollView>
+
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/add_meal"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/button_margin_bottom"
+        android:backgroundTint="@color/button_background"
+        android:textColor="@color/button_text"
+        android:paddingLeft="@dimen/button_padding_horizontal"
+        android:paddingRight="@dimen/button_padding_horizontal"
+        android:paddingTop="@dimen/button_padding_vertical"
+        android:paddingBottom="@dimen/button_padding_vertical"
+        android:textSize="@dimen/button_text_size" />
+
+    <Button
+        android:id="@+id/viewHistoryButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/view_meal_history"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/addButton"
+        android:layout_marginTop="@dimen/margin_small"
+        android:backgroundTint="@color/button_background"
+        android:textColor="@color/button_text" />
+</RelativeLayout>

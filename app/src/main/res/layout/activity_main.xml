@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.wear.widget.BoxInsetLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background"
+    tools:context=".activities.MainActivity">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/main_header_margin_top"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/titleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/main_title"
+                android:textColor="@color/color_text_primary"
+                android:textSize="@dimen/main_title_text_size" />
+
+            <TextView
+                android:id="@+id/subtitleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:fontFamily="sans-serif-light"
+                android:text="@string/main_subtitle"
+                android:textColor="@color/color_text_primary"
+                android:textSize="@dimen/main_subtitle_text_size" />
+
+        </LinearLayout>
+
+        <androidx.wear.widget.WearableRecyclerView
+            android:id="@+id/workout_list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="@dimen/main_recycler_margin_top"
+            android:scrollbars="vertical" />
+
+        <ImageButton
+            android:id="@+id/actionNotification"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center"
+            android:background="@android:color/transparent"
+            android:padding="@dimen/main_button_padding"
+            android:src="@drawable/ic_notification"
+            android:contentDescription="@string/notification_button_description"
+            app:tint="@color/color_text_primary" />
+    </FrameLayout>
+</androidx.wear.widget.BoxInsetLayout>
